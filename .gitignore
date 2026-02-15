@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Calibrated values (user-specific)
+calibrated_values/*.txt
+
+# Screenshots and recordings
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.avi
+
+# OS
+.DS_Store
+Thumbs.db
